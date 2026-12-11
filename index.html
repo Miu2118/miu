@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal de Becas</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            padding: 30px;
+        }
+
+        button {
+            background-color: #2457a7;
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Portal de Becas</h1>
+    <p>Encuentra oportunidades para continuar tus estudios.</p>
+
+    <label for="nombre">Nombre del estudiante:</label>
+    <input type="text" id="nombre">
+
+    <button onclick="buscar()">Buscar becas</button>
+
+    <p id="resultado" role="status"></p>
+
+    <script>
+        function buscar() {
+            let nombre = document.getElementById("nombre").value;
+
+            if (nombre.trim() === "") {
+                document.getElementById("resultado").textContent =
+                    "Ingresa tu nombre.";
+            } else {
+                document.getElementById("resultado").textContent =
+                    "Hola " + nombre + ", búsqueda de demostración realizada.";
+            }
+        }
+    </script>
+
+</body>
+</html>
